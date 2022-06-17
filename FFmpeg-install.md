@@ -17,8 +17,10 @@ Select **ffmpeg-git-full.7z** or go to this [link](https://www.gyan.dev/ffmpeg/b
 
 ![image](https://user-images.githubusercontent.com/107706059/174398715-b76a92b4-51bb-4c69-b056-1c00b297d387.png)
 
-Now, we have a .7z installed, we have to extract it somewhere easy to follow. For me i will add it to `C:\`
-Rename it to 'ffmpeg' for more readability.
+Now, we have a .7z installed, we have to extract it somewhere easy to follow. For me i will add it to **`C:\`**
+Rename it to **'ffmpeg'** for more readability. 
+
+The result will be **"C:\ffmpeg"**
 
 Now we have to add a system environment variables, Trust me it's not hard.
 1. Press `Windows + S`
@@ -28,7 +30,7 @@ Now we have to add a system environment variables, Trust me it's not hard.
 
 ![image](https://user-images.githubusercontent.com/107706059/174399743-eb1d3fb6-4c15-49da-9cf6-40c19f14bbe7.png)
 
-5. Double click or click edit on "Path" variable. A new and last window will appear.
+5. Double click or click edit on **"Path"** variable. A new and last window will appear.
 
 ![image](https://user-images.githubusercontent.com/107706059/174400292-d365ad9c-90bd-4532-a360-0bc3dcbdd223.png)
 
@@ -36,4 +38,5 @@ Now we have to add a system environment variables, Trust me it's not hard.
 
 ![image](https://user-images.githubusercontent.com/107706059/174400514-cea36d09-7e25-4d2c-aeba-a3adffa05d14.png)
 
+Remember that you need to add the `/bin` folder!! So the path is `C:\ffmpeg\bin` as show above!
 ***
